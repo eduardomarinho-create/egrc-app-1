@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { API_QUERY } from '../config';
 
-// Hook personalizado para buscar dados de clientes
+// Hook personalizado para buscar dados de clientes teste
 export function useGetTiposDocumentos(formData) {
   const [acoesJudiciais, setCustomers] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
@@ -34,3 +34,4 @@ export function useGetTiposDocumentos(formData) {
     customersEmpty: !acoesJudiciais?.length
   };
 }
+
